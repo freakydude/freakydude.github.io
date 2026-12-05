@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>3D Printer on freakyDude&#39;s Blog</title>
+    <title>3d Printer on freakyDude&#39;s Blog</title>
     <link>https://blog.freakydu.de/tags/3d-printer/</link>
-    <description>Recent content in 3D Printer on freakyDude&#39;s Blog</description>
+    <description>Recent content in 3d Printer on freakyDude&#39;s Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 17 Nov 2026 19:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://blog.freakydu.de/tags/3d-printer/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sailhand: A Native Touch Screen for Klipper with Happy Hare, AFC, Tool Changers and Spoolman</title>
       <link>https://blog.freakydu.de/posts/2026-11-17-sailhand_klipper_touch_screen/</link>
       <pubDate>Tue, 17 Nov 2026 19:00:00 +0100</pubDate>
       <guid>https://blog.freakydu.de/posts/2026-11-17-sailhand_klipper_touch_screen/</guid>
-      <description>Announcing Sailhand, my open-source touch screen app for Klipper printers. What it does, what is cool about it, and how to install and try it on a Raspberry Pi or a BTT CB1.</description>
+      <description>My open-source touch screen app for Klipper printers. What it does, what is cool about it, and how to install it on a Raspberry Pi or a BTT CB1, or run it on Android, Linux and Windows.</description>
     </item>
     <item>
       <title>Flash the BTT Manta M8P and EBB42 with Klipper Using Katapult</title>

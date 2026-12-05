@@ -6,14 +6,21 @@
     <description>Recent content on freakyDude&#39;s Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 17 Nov 2026 19:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://blog.freakydu.de/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Enable the Native NVMe Driver on Windows 11 (Unofficial Registry Trick)</title>
+      <link>https://blog.freakydu.de/posts/2026-12-05-windows_11_native_nvme_driver/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://blog.freakydu.de/posts/2026-12-05-windows_11_native_nvme_driver/</guid>
+      <description>Windows 11 ships Microsoft&amp;#39;s new native NVMe driver, but it is switched off. Why you might want it, what it brings, and how to turn it on with three registry values on Windows 11 24H2 and newer. An unofficial trick, not supported by Microsoft.</description>
+    </item>
     <item>
       <title>Sailhand: A Native Touch Screen for Klipper with Happy Hare, AFC, Tool Changers and Spoolman</title>
       <link>https://blog.freakydu.de/posts/2026-11-17-sailhand_klipper_touch_screen/</link>
       <pubDate>Tue, 17 Nov 2026 19:00:00 +0100</pubDate>
       <guid>https://blog.freakydu.de/posts/2026-11-17-sailhand_klipper_touch_screen/</guid>
-      <description>Announcing Sailhand, my open-source touch screen app for Klipper printers. What it does, what is cool about it, and how to install and try it on a Raspberry Pi or a BTT CB1.</description>
+      <description>My open-source touch screen app for Klipper printers. What it does, what is cool about it, and how to install it on a Raspberry Pi or a BTT CB1, or run it on Android, Linux and Windows.</description>
     </item>
     <item>
       <title>Flash the BTT Manta M8P and EBB42 with Klipper Using Katapult</title>
