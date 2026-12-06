@@ -6,15 +6,8 @@
     <description>Recent content in Windows on freakyDude&#39;s Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://blog.freakydu.de/tags/windows/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Enable the Native NVMe Driver on Windows 11 (Unofficial Registry Trick)</title>
-      <link>https://blog.freakydu.de/posts/2026-12-05-windows_11_native_nvme_driver/</link>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://blog.freakydu.de/posts/2026-12-05-windows_11_native_nvme_driver/</guid>
-      <description>Windows 11 ships Microsoft&amp;#39;s new native NVMe driver, but it is switched off. Why you might want it, what it brings, and how to turn it on with three registry values on Windows 11 24H2 and newer. An unofficial trick, not supported by Microsoft.</description>
-    </item>
     <item>
       <title>Set Up Rust and Bevy in WSL2 on Windows 11</title>
       <link>https://blog.freakydu.de/posts/2022-03-11-rust_bevy_wsl2/</link>

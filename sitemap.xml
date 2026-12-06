@@ -5,25 +5,13 @@
     <loc>https://blog.freakydu.de/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://blog.freakydu.de/tags/3d-printer/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://blog.freakydu.de/categories/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://blog.freakydu.de/categories/developer/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://blog.freakydu.de/posts/2026-12-05-windows_11_native_nvme_driver/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://blog.freakydu.de/posts/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://blog.freakydu.de/tags/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://blog.freakydu.de/tags/windows/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://blog.freakydu.de/tags/3d-printer/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://blog.freakydu.de/tags/filaments/</loc>
@@ -41,10 +29,16 @@
     <loc>https://blog.freakydu.de/tags/moonraker/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://blog.freakydu.de/posts/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://blog.freakydu.de/tags/rust/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://blog.freakydu.de/posts/2026-11-17-sailhand_klipper_touch_screen/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://blog.freakydu.de/tags/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://blog.freakydu.de/tags/touchscreen/</loc>
@@ -147,6 +141,9 @@
     <lastmod>2026-11-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://blog.freakydu.de/posts/2022-03-11-rust_bevy_wsl2/</loc>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://blog.freakydu.de/tags/windows/</loc>
     <lastmod>2026-11-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://blog.freakydu.de/tags/wsl/</loc>
