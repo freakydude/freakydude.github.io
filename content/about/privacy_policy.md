@@ -1,12 +1,12 @@
 ---
 title: "Privacy Policy"
 date: 2020-04-18
-lastmod: 2026-11-17
+lastmod: 2026-12-29
 author: freakyDude
 type: about
 ---
 
-This privacy policy explains which personal data is processed when you visit this blog, why, and what rights you have. In short: this is a private, static blog without analytics, tracking, or advertising. The site itself sets no cookies. Personal data is processed only by the hosting provider and by the few third-party services listed below.
+This privacy policy explains which personal data is processed when you visit this blog or the Sailhand website under the same domain, why, and what rights you have. In short: these are private, static pages without analytics, tracking, or advertising. The pages themselves set no cookies; Cloudflare, which delivers them, sets one to tell people from bots (section 3). Personal data is processed only by the hosting provider, by Cloudflare, and by the few third-party services listed below.
 
 ### 1. Controller
 
@@ -21,21 +21,31 @@ Email: <developer@freakydu.de>
 
 ### 2. Hosting by GitHub Pages
 
-This blog is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.
+The pages are hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.
 
-When you open a page, your browser sends technical data to GitHub's servers, in particular your IP address, the date and time of the request, the requested page, the referrer URL, and your browser and operating system. According to GitHub, the visitor's IP address is logged and stored for security purposes. I have no access to these logs.
+When you open a page, technical data is sent to GitHub's servers through Cloudflare (section 3), in particular your IP address, the date and time of the request, the requested page, the referrer URL, and your browser and operating system. According to GitHub, the visitor's IP address is logged and stored for security purposes. I have no access to these logs.
 
 The legal basis is Art. 6 (1) (f) GDPR. My legitimate interest lies in providing the website securely and reliably. GitHub, Inc. is certified under the EU-U.S. Data Privacy Framework, on which the transfer to the USA is based (Art. 45 GDPR).
 
 More information: <https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement>
 
-### 3. Storage in your browser
+### 3. Delivery and protection by Cloudflare
 
-The site stores two settings in your browser's local storage: your choice of light or dark theme (`pref-theme`) and the scroll position of the menu (`menu-scroll-position`). This data never leaves your device and is not sent to me or anyone else. You can delete it at any time in your browser settings.
+The domain `freakydu.de` uses Cloudflare, a service of Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA. The pages are stored at GitHub, but every request passes through Cloudflare's servers, which forward it to GitHub and protect the site against attacks and automated access. In doing so, Cloudflare processes your IP address, the date and time of the request, the requested page, the referrer URL, and your browser and operating system.
+
+To tell people from bots, Cloudflare adds a small script to the pages and stores the result in the cookie `cf_clearance`. The cookie is valid for up to one year. You can delete it at any time in your browser settings.
+
+The legal basis is Art. 6 (1) (f) GDPR, and § 25 (2) no. 2 TDDDG for the cookie. My legitimate interest lies in providing the website securely and reliably. Cloudflare, Inc. is certified under the EU-U.S. Data Privacy Framework, on which the transfer to the USA is based (Art. 45 GDPR).
+
+More information: <https://www.cloudflare.com/privacypolicy/>
+
+### 4. Storage in your browser
+
+The blog stores two settings in your browser's local storage: your choice of light or dark theme (`pref-theme`) and the scroll position of the menu (`menu-scroll-position`). The Sailhand documentation stores how you left it (names starting with `mdbook-`, and the scroll position of its menu). This data never leaves your device and is not sent to me or anyone else. You can delete it at any time in your browser settings.
 
 Storing these settings is strictly necessary to provide the function you requested (§ 25 (2) no. 2 TDDDG). The legal basis for any related processing is Art. 6 (1) (f) GDPR.
 
-### 4. Comments with utterances
+### 5. Comments with utterances
 
 Blog posts include a comment section provided by the open-source service utterances (<https://utteranc.es>). Comments are stored as issues in the public GitHub repository of this blog.
 
@@ -47,15 +57,15 @@ The legal basis for loading the comment section is Art. 6 (1) (f) GDPR; my legit
 
 More information: <https://github.com/utterance/utterances> and the GitHub privacy statement linked above.
 
-### 5. Links to other websites
+### 6. Links to other websites
 
 The blog contains plain links to other websites, for example to GitHub, Discord, YouTube, Buy Me a Coffee, Ko-fi (including the Ko-fi button below each post, whose image is served from this site), and the share buttons below each post. No data is transmitted to these services until you click such a link. After that, the privacy policy of the respective provider applies.
 
-### 6. Contact by email
+### 7. Contact by email
 
 If you contact me by email, I process your email address and the content of your message to answer your request. The legal basis is Art. 6 (1) (f) GDPR, or Art. 6 (1) (b) GDPR if your request relates to a contract. I delete the data once your request has been dealt with, unless statutory retention obligations apply.
 
-### 7. Your rights
+### 8. Your rights
 
 Under the GDPR you have the right
 
@@ -72,6 +82,6 @@ To exercise these rights, an informal email to the address above is enough.
 
 You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). The authority responsible for me is the Bavarian State Office for Data Protection Supervision (Bayerisches Landesamt für Datenschutzaufsicht), Promenade 18, 91522 Ansbach, Germany, <https://www.lda.bayern.de>.
 
-### 8. Changes to this privacy policy
+### 9. Changes to this privacy policy
 
 I update this privacy policy when the blog or the services it uses change. The current version is always available on this page.
