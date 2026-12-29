@@ -6,7 +6,7 @@
     <description>Recent content on freakyDude&#39;s Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://blog.freakydu.de/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sailhand: A Native Touch Screen for Klipper with Happy Hare, AFC, Tool Changers and Spoolman</title>
@@ -143,9 +143,7 @@ Germany&lt;/p&gt;</description>
       <link>https://blog.freakydu.de/about/privacy_policy/</link>
       <pubDate>Sat, 18 Apr 2020 00:00:00 +0000</pubDate>
       <guid>https://blog.freakydu.de/about/privacy_policy/</guid>
-      <description>&lt;p&gt;This privacy policy explains which personal data is processed when you visit this blog, why, and what rights you have. In short: this is a private, static blog without analytics, tracking, or advertising. The site itself sets no cookies. Personal data is processed only by the hosting provider and by the few third-party services listed below.&lt;/p&gt;
-&lt;h3 id=&#34;1-controller&#34;&gt;1. Controller&lt;/h3&gt;
-&lt;p&gt;The controller within the meaning of the General Data Protection Regulation (GDPR) is:&lt;/p&gt;</description>
+      <description>&lt;p&gt;This privacy policy explains which personal data is processed when you visit this blog or the Sailhand website under the same domain, why, and what rights you have. In short: these are private, static pages without analytics, tracking, or advertising. The pages themselves set no cookies; Cloudflare, which delivers them, sets one to tell people from bots (section 3). Personal data is processed only by the hosting provider, by Cloudflare, and by the few third-party services listed below.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
