@@ -1,11 +1,11 @@
 ---
 title: "Sailhand: A Native Touch Screen for Klipper with Happy Hare, AFC, Tool Changers and Spoolman"
 date: 2026-11-17T19:00:00+01:00
-lastmod: 2026-12-05
+lastmod: 2026-12-29
 description: My open-source touch screen app for Klipper printers. What it does, what is cool about it, and how to install it on a Raspberry Pi or a BTT CB1, or run it on Android, Linux and Windows.
 draft: false
 tags:
-  - 3D printer
+  - 3d printer
   - klipper
   - moonraker
   - touchscreen
@@ -19,13 +19,13 @@ categories:
 
 I have been working on a touch screen for my printers for a while now, and it has reached the point where I want you to try it. It is called Sailhand, it is open source, and it is a small native app for the display on your Klipper printer.
 
-I started it because I wanted one screen that handles everyday printing and also knows about the multi-material and tool changer setups I run. Sailhand runs on the printer host (a Raspberry Pi, a BTT CB1/CB2 and similar), starts fullscreen at boot and talks to [Klipper](https://www.klipper3d.org/) through [Moonraker](https://moonraker.readthedocs.io/). It is written in Rust with [Slint](https://slint.dev/), so there is no browser and no desktop environment involved. The same app also runs natively on Android, so a phone or tablet works as a printer display as well.
+I started it because I wanted one screen that handles everyday printing and also knows about the multi-material and tool changer setups I run. Sailhand runs on the printer host (a Raspberry Pi, a BTT CB1/CB2 and similar), starts fullscreen at boot and talks to [Klipper](https://www.klipper3d.org/) through [Moonraker](https://moonraker.readthedocs.io/). It is written in Rust with [Slint](https://slint.dev/), so there is no browser and no desktop environment involved. The same app also runs natively on Android, so a phone or tablet works as a printer display as well. There is a [Sailhand website](https://blog.freakydu.de/sailhand/) with the full documentation, too.
 
-> **Update (December 2026):** Sailhand has moved fast since the first announcement: more than 20 releases in under three weeks. This post now covers what is new, such as several printers in one app, HTTPS, Wi-Fi per network adapter, display rotation, a selectable accent color and more switches for Happy Hare and AFC. All screenshots are new.
+> **Update (December 2026):** Sailhand keeps moving fast. New since the last update of this post are guided calibration for almost everything on the printer, one page for macros, setup and console, all heads of a tool changer at a glance, and filament that moves live on the screen with Happy Hare 4.3. The latest addition is a live picture of your print, drawn from the G-code. The picture, the new print page around it and the recent files are still in the pre-releases (update channel `beta`) and come with the next stable release, 0.11.0. The screenshots already show them.
 
-![Sailhand print page with Happy Hare, buffer and FlowGuard](images/print.png)
+![Sailhand print page with the live picture of the print and the Happy Hare gates](images/print.png)
 
-> **Caution:** Sailhand is young software. I tested it on a modified Artillery Sidewinder, on my Voron 2.4 with Happy Hare, and on a friend's Voron 2.4 with an ERCF, and it runs great there. Tool changers, AFC and Happy Hare with several units are only tested against a simulated printer, not on real machines. The Android app has been tried in the emulator and on one phone so far. Sailhand moves motors, heats and restarts services, so do not leave your printer unattended while you try it. It comes without any warranty, as far as the law allows (see the GPL).
+> **Caution:** Sailhand is a personal project. I do not expect it to harm your printer, but you use it at your own risk: it comes without warranty or liability, as far as the law allows (see the GPL). It moves motors, heats and restarts services, so keep an eye on the printer while you try it.
 
 ## What you can use it for
 
@@ -33,11 +33,14 @@ For everyday printing it covers what you would expect from a printer touch scree
 
 ### Printing and files
 
-- Browse your files with thumbnails. The list shows how the last print of each file ended (completed, cancelled or failed) and when.
-- Prepare a file before you start it: the print page then shows the estimates and the filament per tool.
+- Watch your print grow in a live picture, drawn from the G-code in your filament colors, with the time left, the end time and the filament it still needs.
+- Pick one of your recent files right on the print page when nothing is printing, or browse all files with thumbnails. The list shows how the last print of each file ended (completed, cancelled or failed) and when.
+- Prepare a file before you start it: the print page then shows the whole part, the estimates, and which filament each tool would print with.
 - Start, pause and cancel a print, pause at a layer, and exclude objects on a bed map with the outlines from your slicer.
 - See the M117 display message on the print page. If the print pauses and the nozzle is too cold to extrude, the pause banner tells you and offers to heat it.
 - After a cancelled or failed print, the summary tells you how far it got.
+
+![Prepared file with the picture of the part and the filament check](images/print-prepared.png)
 
 ![File browser with thumbnails and the outcome of the last print](images/files.png)
 
@@ -47,10 +50,12 @@ For everyday printing it covers what you would expect from a printer touch scree
 
 - Jog X, Y and Z with selectable steps or a live joystick pad, type in a position, home, turn the motors off, and run QGL or Z tilt.
 - Tune a running print: Z offset babysteps, speed and flow, and in an expert tab pressure advance, velocity and acceleration limits, square corner velocity, minimum cruise ratio and firmware retraction.
-- Level the bed with screws tilt and the paper test (with Klipper's own `TESTZ` steps), look at your bed mesh as a colored map, and check the changes before `SAVE_CONFIG`.
-- Set up an eddy current probe with a guide, and run PID tuning with a chart.
+- Calibrate step by step under Actions → Setup. Sailhand offers only what your printer has the hardware for: a check of endstops, steppers and probe, PID tuning, extruder rotation distance, Z height with the paper test, probe offset, eddy probe, load cell, bed screws, gantry leveling, bed mesh, input shaper and more.
+- See each result next to the configured value before you save it, and look at your bed mesh as a colored map. The [calibration guide](https://blog.freakydu.de/sailhand/docs/calibration.html) suggests a good order for a new printer.
 
 ![Motion page for jogging and homing](images/move.png)
+
+![Setup page with the paper test for the Z height](images/calibrate.png)
 
 ![Bed mesh as a colored map](images/bed-mesh.png)
 
@@ -65,9 +70,10 @@ For everyday printing it covers what you would expect from a printer touch scree
 
 ### Console, macros and system
 
-- Use the console with history and live answers, and run your macros, with forms for their parameters.
+- Run your macros, with forms for their parameters, and use the console with history and live answers. Both are on the Actions page, next to Setup.
+- Find all faults, errors and notices in one place. A tap on a message leads to where it is dealt with.
 - Restart Klipper, the firmware or Moonraker, reboot or shut down the host, and switch power devices.
-- Update Sailhand and everything else through Moonraker's update manager, one by one or all at once.
+- Update Sailhand and everything else through Moonraker's update manager, one by one or all at once. A tap on an entry shows what is coming, such as release notes or commits.
 - Manage Wi-Fi. All network adapters are listed, and Wi-Fi is set up per adapter.
 - Export the logs or create a bug report with private data removed.
 
@@ -77,9 +83,9 @@ For everyday printing it covers what you would expect from a printer touch scree
 
 The part I care about most is multi-material and multi-tool support. ERCF, Tradrack, Box Turtle, StealthChanger and more all end up on one Changer page:
 
-- [Happy Hare](https://github.com/moggieuk/Happy-Hare) 4.1 or newer, also with several units: gates, bypass, the filament path, the sync-feedback buffer, FlowGuard, the tool map with EndlessSpool and a Service tab. Sync feedback can be switched on and off right there.
-- [AFC](https://github.com/AFCProject/AFC-Klipper-Add-On) lanes, the load path and the tool map. Quiet mode and the virtual bypass have their own switches.
-- Tool changers through [klipper-toolchanger](https://github.com/viesturz/klipper-toolchanger): heads, select, pick up and drop, initialize and recover.
+- [Happy Hare](https://github.com/moggieuk/Happy-Hare) (a current v4), also with several units: gates, bypass, the filament path, the sync-feedback buffer, FlowGuard, the tool map with EndlessSpool and a Service tab. With Happy Hare 4.3 or newer you see the filament move from the gate to the nozzle.
+- [AFC](https://github.com/AFCProject/AFC-Klipper-Add-On) lanes, the load path and the tool map. Quiet mode and the virtual bypass have their own switches, and lane to hub, bowden and TD-1 can be calibrated.
+- Tool changers through [klipper-toolchanger](https://github.com/viesturz/klipper-toolchanger) and [klipper-toolchanger-easy](https://github.com/jwellman80/klipper-toolchanger-easy), also with a multi-material unit on a head: all heads with spool and temperature, select, pick up and drop, initialize and recover.
 - [Spoolman](https://github.com/Donkie/Spoolman): the spool in use, a spool picker with weighing, and hints before a print when the file and the filament differ (material, weight, nozzle size). It never blocks a print, it only tells you. Sailhand also compares the printer's copy of the spool data with Spoolman.
 
 ![Happy Hare gates](images/mmu.png)
@@ -94,12 +100,12 @@ The part I care about most is multi-material and multi-tool support. ERCF, Tradr
 
 A few more things I like:
 
-- **It shows only what your printer has.** No Happy Hare, no Happy Hare page. It also points out things that look unusual, without forbidding them. Every message leads you to the page or routine that fixes it.
+- **It shows only what your printer has.** No Happy Hare, no Happy Hare page. It also points out things that look unusual, without forbidding them.
 - **Several printers in one app.** Sailhand finds printers on your network, and you can add others by address and switch between them. A running print just continues when you switch. HTTPS to Moonraker works too, including self-signed certificates.
 - **Your color.** Pick an accent color from presets or any hue you like. Sailhand warns you when it gets too close to a warning color.
-- **Native and light.** It starts fullscreen at boot via cage, a small Wayland kiosk, and needs no browser. The installer can rotate the display, picture and touch together. Displays that only offer a framebuffer, such as small SPI screens, work too.
+- **Native and light.** It starts fullscreen at boot via cage, a small Wayland kiosk, and needs no browser. The display can be rotated, picture and touch together. Displays that only offer a framebuffer, such as small SPI screens, work too.
 - **Updates like Mainsail and Fluidd.** On the printer, new versions show up in Moonraker's update manager.
-- **No cloud, no telemetry.** On the printer, Sailhand only talks to your Moonraker. The Android, Linux and Windows apps check GitHub once a day for a new version, and you can turn that off.
+- **No cloud, no telemetry.** Sailhand talks to the Moonraker of your printer. It asks GitHub only for the notes of an update when you open them and, on Android and Windows, once a day for a new version, which you can turn off.
 - **Native Android app.** Sailhand also runs as a real native app on Android phones and tablets, not as a web page. Put an old tablet next to the printer and use it as a touch screen, or control the printer from your phone. It talks to the same Moonraker, so you need no extra setup on the printer.
 - **Desktop too.** You can also run it as a window on a Linux or Windows desktop.
 - **Open source.** It is licensed under GPL-3.0-or-later, and use is free for everyone.
@@ -114,7 +120,7 @@ A few more things I like:
 ### Software
 
 - Klipper with Moonraker, as set up by KIAUH, MainsailOS and similar.
-- A host with Debian 12 or 13, Raspberry Pi OS Bookworm (or newer), Ubuntu 22.04 or 24.04, or Armbian. The installer checks the rest.
+- A host with Debian 12, Raspberry Pi OS Bookworm or Ubuntu 22.04 (or newer), or Armbian based on one of them. The installer checks the rest.
 - For the app: Android 7.0 or newer on a 64-bit ARM device, or a Linux or Windows PC.
 
 ## Install
@@ -128,20 +134,20 @@ curl -fsSLO https://github.com/freakydude/sailhand/releases/latest/download/get-
 bash get-sailhand.sh -m http://127.0.0.1:7125
 ```
 
-The script picks the build for your system, installs the few packages it needs and sets up a service. Sailhand then starts on the display at every boot. With `-r 90`, `-r 180` or `-r 270` the installer rotates the display, and with `-c beta` you get the pre-releases instead of the stable releases. There are also `.deb` and Arch packages, if you prefer those.
+The script picks the build for your system, installs the few packages it needs and sets up a service. Sailhand then starts on the display at every boot, and new versions show up in the update list of Mainsail, Fluidd and Sailhand itself. With `-r 90`, `-r 180` or `-r 270` the installer rotates the display, and with `-c beta` you get the pre-releases instead of the stable releases. There are also [`.deb` and Arch packages](https://blog.freakydu.de/sailhand/docs/packages.html), if you prefer those.
 
 ### On Android, Linux and Windows
 
-If you do not want to touch your printer host yet, try the app first. The Android APK is attached to the latest pre-release on [GitHub](https://github.com/freakydude/sailhand/releases); it is not in the Play Store, but Obtainium can keep it up to date. For Windows there is a zip with `sailhand.exe`, for Linux the `.deb`. Then pick your printer under System → Printers. The [install guide](https://github.com/freakydude/sailhand/blob/main/docs/install.md) describes all the ways to install it.
+If you do not want to touch your printer host yet, try the app first. The Android APK is attached to every release on [GitHub](https://github.com/freakydude/sailhand/releases); it is not in the Play Store, but Obtainium can keep it up to date. For Windows there is a zip with `sailhand.exe`, for Linux the `.deb`. Then pick your printer under System → Printers. The [installation guide](https://blog.freakydu.de/sailhand/docs/install.html) describes all the ways to install it.
 
 ## Try it and tell me
 
-On my machines it runs great, but I cannot do much more alone. I only have a few printers to test on, so I need you: install it, play with it and tell me what works and what does not. This is especially true if you run a tool changer, AFC or several Happy Hare units, since I could only test those against a simulated printer.
+I cannot own every printer, so I need you: install it, play with it and tell me what works and what does not. I am especially curious to hear from you if you run a tool changer, AFC or several Happy Hare units.
 
 - Report bugs and missing features as [GitHub issues](https://github.com/freakydude/sailhand/issues/new/choose).
-- Ask questions or show me your printer on [Discord](https://discord.gg/Ja2cxCcmJQ).
+- Ask questions, share ideas or show me your printer in the [GitHub Discussions](https://github.com/freakydude/sailhand/discussions).
 
-It is a private project I work on in my spare time, so answers may take a while. The documentation is in the [docs folder of the repository](https://github.com/freakydude/sailhand/tree/main/docs).
+It is a private project I work on in my spare time, so answers may take a while. The [documentation](https://blog.freakydu.de/sailhand/docs/) also has a page on [troubleshooting](https://blog.freakydu.de/sailhand/docs/troubleshooting.html).
 
 ## Conclusion
 
@@ -149,13 +155,15 @@ Sailhand is my attempt at a touch screen that fits a printer instead of the othe
 
 ## Further links
 
+- [Sailhand website](https://blog.freakydu.de/sailhand/)
 - [Sailhand on GitHub](https://github.com/freakydude/sailhand)
-- [Sailhand documentation](https://github.com/freakydude/sailhand/tree/main/docs)
+- [Sailhand documentation](https://blog.freakydu.de/sailhand/docs/)
 - [Klipper](https://www.klipper3d.org/)
 - [Moonraker](https://moonraker.readthedocs.io/)
 - [Happy Hare](https://github.com/moggieuk/Happy-Hare)
 - [AFC](https://github.com/AFCProject/AFC-Klipper-Add-On)
 - [klipper-toolchanger](https://github.com/viesturz/klipper-toolchanger)
+- [klipper-toolchanger-easy](https://github.com/jwellman80/klipper-toolchanger-easy)
 - [Spoolman](https://github.com/Donkie/Spoolman)
 - [Slint](https://slint.dev/)
 

@@ -45,6 +45,10 @@ menu:
       name: about
       url: /about/
       weight: 5
+    - identifier: sailhand
+      name: Sailhand
+      url: https://blog.freakydu.de/sailhand/
+      weight: 6
 
 params:
   defaultTheme: auto
@@ -62,6 +66,8 @@ params:
     favicon16x16: "/favicon-16x16.png"
     favicon32x32: "/favicon-32x32.png"
     apple_touch_icon: "/apple-touch-icon.png"
+    theme_color: "#121417"
+    msapplication_TileColor: "#121417"
     # safari_pinned_tab: "/apple-touch-icon.png" (should be a svg)
   schema:
     publisherType: "Person"      
@@ -89,8 +95,6 @@ params:
       This blog is mainly about some facts where it was hard to find all the needed information in one place.
 
   socialIcons:
-    - name: discord
-      url: "https://discord.gg/4gN4GqHGx5"
     - name: github
       url: "https://github.com/freakydude/"
     - name: youtube

@@ -59,7 +59,7 @@ More information: <https://github.com/utterance/utterances> and the GitHub priva
 
 ### 6. Links to other websites
 
-The blog contains plain links to other websites, for example to GitHub, Discord, YouTube, Buy Me a Coffee, Ko-fi (including the Ko-fi button below each post, whose image is served from this site), and the share buttons below each post. No data is transmitted to these services until you click such a link. After that, the privacy policy of the respective provider applies.
+The blog contains plain links to other websites, for example to GitHub, YouTube, Buy Me a Coffee, Ko-fi (including the Ko-fi button below each post, whose image is served from this site), and the share buttons below each post. No data is transmitted to these services until you click such a link. After that, the privacy policy of the respective provider applies.
 
 ### 7. Contact by email
 
