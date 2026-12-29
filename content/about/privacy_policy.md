@@ -13,11 +13,9 @@ This privacy policy explains which personal data is processed when you visit thi
 The controller within the meaning of the General Data Protection Regulation (GDPR) is:
 
 Frank Roth\
-Badstr. 40a\
-90762 Fürth\
-Germany
-
 Email: <developer@freakydu.de>
+
+My postal address is in the [imprint]({{< relref "imprint.md" >}}).
 
 ### 2. Hosting by GitHub Pages
 
