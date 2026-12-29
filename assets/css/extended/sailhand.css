@@ -20,7 +20,9 @@
     /* The app's cyan is too pale for text on a light ground. */
     --accent: #00707a;
     --on-accent: #ffffff;
-    --text-weight: 400;
+    /* As on the Sailhand website. The same in both modes: letters get wider with the weight, so lines would break
+       differently after switching. */
+    --text-weight: 350;
     --strong-weight: 600;
     --font: "Noto Sans", system-ui, sans-serif;
     --mono: ui-monospace, "Cascadia Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
@@ -38,8 +40,6 @@
     --border: #343a42;
     --accent: #00c8d8;
     --on-accent: #121417;
-    /* A little lighter than regular: light text on a dark ground looks bolder than it is. */
-    --text-weight: 350;
 }
 
 .list {
